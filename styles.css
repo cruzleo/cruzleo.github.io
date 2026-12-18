@@ -148,7 +148,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.8125rem; font-weight: 600; color: var(--accent-strong); margin-bottom: var(--space-2); }
 
 /* ---------- Projects ---------- */
-.projects { display: grid; gap: var(--space-8); grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.projects { display: grid; gap: var(--space-8); grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
 .project-card {
   display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); overflow: hidden; transition: transform .25s, box-shadow .25s, border-color .25s;
