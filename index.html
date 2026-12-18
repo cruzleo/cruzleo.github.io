@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leo Cruz — Developer</title>
+  <meta name="claude:search" content="A one-page developer portfolio with a hero, project cards that open short case studies, services, an about section and a contact call to action. Clean sage-green look with light and dark themes. Also called a personal site or resume website.">
+  <meta name="description" content="Leo Cruz is a developer who builds fast, reliable web apps. See selected projects and get in touch.">
+  <meta property="og:title" content="Leo Cruz — Developer">
+  <meta property="og:description" content="Selected projects, services and contact details.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#4A6343">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply saved/system theme before paint to avoid a flash.
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="nav__brand" href="#top" data-bind="profile.name">Leo Cruz</a>
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm" href="#contact">Hire me</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top">
+      <p class="badge" id="availability" hidden><span class="badge__dot" aria-hidden="true"></span>Available for new projects</p>
+      <h1 class="hero__title">
+        <span class="hero__name">Hi, I'm <span data-bind="profile.name">Leo Cruz</span>.</span>
+        <span data-bind="profile.headline">I build fast, reliable web apps that help businesses grow.</span>
+      </h1>
+      <p class="hero__intro" data-bind="profile.intro">I turn ideas into clean, working products — from first sketch to launch and beyond.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary" href="#contact">Get in touch</a>
+        <a class="btn btn--ghost" href="#work">See my work</a>
+      </div>
+      <p class="hero__meta"><span data-bind="profile.role">Full-stack developer</span> · <span data-bind="profile.location">Remote · available worldwide</span></p>
+    </section>
+
+    <section class="section container" id="work" aria-labelledby="work-title">
+      <div class="section__head">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="work-title">Projects I'm proud of</h2>
+      </div>
+      <div class="projects" id="projects"></div>
+    </section>
+
+    <section class="section section--tint" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">How I can help</h2>
+        </div>
+        <div class="services" id="services-list"></div>
+      </div>
+    </section>
+
+    <section class="section container about" id="about" aria-labelledby="about-title">
+      <div class="about__media">
+        <div class="avatar" id="avatar" aria-hidden="true"></div>
+        <dl class="stats" id="stats"></dl>
+      </div>
+      <div class="about__body">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">A bit about me</h2>
+        <div id="bio"></div>
+        <h3 class="about__sub">Tools I use</h3>
+        <ul class="tags" id="skills"></ul>
+        <a class="btn btn--ghost" id="resume-link" href="assets/resume.pdf" download>Download résumé</a>
+      </div>
+    </section>
+
+    <section class="section container" id="testimonials" aria-labelledby="testimonials-title" hidden>
+      <div class="section__head">
+        <p class="eyebrow">Kind words</p>
+        <h2 id="testimonials-title">What clients say</h2>
+      </div>
+      <div class="testimonials" id="testimonials-list"></div>
+    </section>
+
+    <section class="section container" id="contact" aria-labelledby="contact-title">
+      <div class="contact">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Have a project in mind?</h2>
+        <p class="contact__text">Tell me what you're building. I usually reply within one business day.</p>
+        <a class="btn btn--primary btn--lg" id="email-link" href="mailto:hello@example.com">Email me</a>
+        <ul class="social" id="social"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="year">2026</span> <span data-bind="profile.name">Leo Cruz</span></p>
+      <ul class="social social--small" id="social-footer"></ul>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="case-study" aria-labelledby="cs-title">
+    <div class="modal__inner">
+      <button class="icon-btn modal__close" type="button" id="cs-close" aria-label="Close case study">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <img class="modal__img" id="cs-img" src="data:," alt="" width="800" height="500">
+      <h2 id="cs-title">Case study</h2>
+      <ul class="tags" id="cs-tags"></ul>
+      <h3>The problem</h3><p id="cs-problem"></p>
+      <h3>What I built</h3><p id="cs-solution"></p>
+      <h3>The result</h3><p id="cs-result"></p>
+      <div class="modal__links" id="cs-links"></div>
+    </div>
+  </dialog>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
