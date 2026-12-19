@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration of an online jewelry store">
+<rect width="800" height="500" fill="#f4f6f1"/>
+<rect x="0" y="0" width="800" height="60" fill="#fff"/>
+<text x="32" y="38" font-family="Georgia,serif" font-size="22" fill="#1b2019">Jewels in the Palace</text>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#545d51"><text x="470" y="36">Shop</text><text x="530" y="36">Rings</text><text x="592" y="36">Necklaces</text></g>
+<rect x="700" y="18" width="70" height="26" rx="13" fill="#4a6343"/><text x="735" y="36" font-family="system-ui,sans-serif" font-size="13" fill="#fff" text-anchor="middle">Cart · 2</text>
+<g>
+<rect x="32" y="88" width="170" height="250" rx="10" fill="#fff" stroke="#e2e7dd"/><rect x="216" y="88" width="170" height="250" rx="10" fill="#fff" stroke="#e2e7dd"/><rect x="400" y="88" width="170" height="250" rx="10" fill="#fff" stroke="#e2e7dd"/><rect x="584" y="88" width="184" height="250" rx="10" fill="#fff" stroke="#e2e7dd"/>
+<circle cx="117" cy="178" r="40" fill="none" stroke="#c9a54a" stroke-width="9"/><path d="M103 140 l14-18 14 18z" fill="#a9d4e6" stroke="#8a9a7b"/>
+<path d="M256 140 q45 80 90 0" fill="none" stroke="#c9a54a" stroke-width="4"/><circle cx="301" cy="190" r="13" fill="#5e7656"/>
+<circle cx="460" cy="178" r="14" fill="none" stroke="#c9a54a" stroke-width="5"/><circle cx="510" cy="178" r="14" fill="none" stroke="#c9a54a" stroke-width="5"/>
+<rect x="626" y="150" width="100" height="56" rx="28" fill="none" stroke="#c9a54a" stroke-width="7"/>
+<g font-family="system-ui,sans-serif"><text x="52" y="270" font-size="14" font-weight="600" fill="#1b2019">Solitaire ring</text><text x="52" y="294" font-size="13" fill="#4a6343">₱ —</text>
+<text x="236" y="270" font-size="14" font-weight="600" fill="#1b2019">Emerald pendant</text><text x="236" y="294" font-size="13" fill="#4a6343">₱ —</text>
+<text x="420" y="270" font-size="14" font-weight="600" fill="#1b2019">Gold hoops</text><text x="420" y="294" font-size="13" fill="#4a6343">₱ —</text>
+<text x="604" y="270" font-size="14" font-weight="600" fill="#1b2019">Bangle</text><text x="604" y="294" font-size="13" fill="#4a6343">₱ —</text></g>
+</g>
+<rect x="32" y="362" width="736" height="110" rx="10" fill="#fff" stroke="#e2e7dd"/>
+<text x="56" y="398" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#1b2019">Admin · Top 5 best sellers</text>
+<g fill="#8a9a7b"><rect x="56" y="414" width="300" height="10" rx="5"/><rect x="56" y="432" width="240" height="10" rx="5" opacity=".8"/><rect x="56" y="450" width="190" height="10" rx="5" opacity=".6"/></g>
+<rect x="420" y="412" width="324" height="44" rx="8" fill="#f4f6f1"/><text x="440" y="440" font-family="system-ui,sans-serif" font-size="13" fill="#545d51">Orders · Products · Customers</text>
+</svg>

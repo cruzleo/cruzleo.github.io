@@ -28,9 +28,9 @@ window.CONTENT = {
     ],
     stats: [
       { value: "2022", label: "Building since" },
-      { value: "4", label: "Featured projects" },
+      { value: "7", label: "Featured projects" },
     ],
-    skills: ["JavaScript", "TypeScript", "React", "Angular", "Node.js", "Express", "Tailwind CSS", "Material UI", "PostgreSQL", "Redis", "Docker", "Kubernetes", "Google Cloud", "CI/CD"],
+    skills: ["JavaScript", "TypeScript", "React", "Angular", "Node.js", "Express", "Tailwind CSS", "Material UI", "PostgreSQL", "Redis", "Docker", "Kubernetes", "Google Cloud", "CI/CD", "Java", "Spring Boot", "NgRx", "jOOQ"],
   },
 
   services: [
@@ -62,6 +62,34 @@ window.CONTENT = {
         problem: "Farmers depend on middlemen to sell their crops, and wholesalers struggle to find reliable supply. Both sides needed one trusted place to trade.",
         solution: "A full-stack platform with three roles. Wholesalers post crop advertisements, farmers respond and sell, and orders and payments are tracked end to end. Farmers can enrol in courses and read farming tips, both sides can file complaints, and admins manage everything from a dashboard with Chart.js reports. The Angular 16 frontend uses NgRx for state, PrimeNG and Bootstrap for UI and GSAP/AOS for motion; the Spring Boot 3 REST API uses Spring Security with JWT, JPA on PostgreSQL, email OTP verification, notifications and file uploads.",
         result: "A working real-time marketplace with role-based dashboards for farmers, wholesalers and admins, built as a team. I worked across the design, the frontend and the backend.",
+      },
+    },
+    {
+      title: "CALM University — School Management System",
+      outcome: "A school system with a public site and portals for admins, faculty, students and parents: admissions, enrollment, grades, attendance, schedules and evaluations.",
+      role: "Team of 4 · design, frontend and backend (179 commits)",
+      tags: ["Angular", "Angular Material", "FullCalendar", "Spring Boot", "jOOQ", "PostgreSQL", "JWT"],
+      image: "assets/lms.svg", // replace with a real screenshot (faculty dashboard)
+      live: "",
+      code: "", // private repo
+      caseStudy: {
+        problem: "A university needed one system to run admissions, enrollment, classes and grading, with a separate view for each kind of user.",
+        solution: "An Angular 16 frontend (Angular Material, FullCalendar schedules, PDF and Excel exports with jsPDF and ExcelJS) on a Spring Boot REST API with jOOQ, PostgreSQL and JWT security. I built most of the Faculty portal (dashboard, subject loads, grades, attendance, profile), the faculty evaluation feature end to end (student form, admin results and backend), the admission and application flow and the public pages, login and the API services, and admin screens for professors, loads and schedules, students, parents and departments. On the backend I worked across professors, grades, attendance, enrollment, schedules, courses and curriculum, plus schema updates, image uploads and CORS/JWT fixes.",
+        result: "A complete multi-portal system delivered by a team of four over three months (June–August 2023), with my work spanning every layer.",
+      },
+    },
+    {
+      title: "Jewels in the Palace — Online Jewelry Store",
+      outcome: "A full-stack jewelry shop with categories, product pages, cart, checkout and order tracking, plus an admin dashboard with top-5 best sellers.",
+      role: "Team of 3 · frontend and backend (80 commits)",
+      tags: ["Angular", "Angular Material", "Spring Boot", "Spring Security + JWT", "PostgreSQL"],
+      image: "assets/jewels.svg", // replace with a real screenshot (shop or product page)
+      live: "",
+      code: "", // private repo
+      caseStudy: {
+        problem: "A jewelry business needed an online store customers could trust, and a simple way for staff to manage products and orders.",
+        solution: "Customers browse by category, view products, add to cart, check out, track orders and edit their profile; admins get a secured dashboard for products, customers and orders. Built with Angular 16 and Angular Material on a Spring Boot 3.1 API (Spring Security, JWT, JPA, Mail) and PostgreSQL. On the frontend I built the main and shared modules, navbar, landing, shop, category and product pages, cart, checkout, orders, profile update, the admin dashboard and the add/update product pages. On the backend I built the Category, Product and Cart APIs with image upload, the full Orders feature, product status, and reworked the User model and service.",
+        result: "A working store with a full purchase flow and admin tools, shipped by a three-person team in June 2023, with most of the shopping experience built by me.",
       },
     },
     {
