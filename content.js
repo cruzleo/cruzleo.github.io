@@ -83,7 +83,7 @@ window.CONTENT = {
       outcome: "A full-stack jewelry shop with categories, product pages, cart, checkout and order tracking, plus an admin dashboard with top-5 best sellers.",
       role: "Team of 3 · frontend and backend (80 commits)",
       tags: ["Angular", "Angular Material", "Spring Boot", "Spring Security + JWT", "PostgreSQL"],
-      image: "assets/jewels.svg", // replace with a real screenshot (shop or product page)
+      image: "assets/jewels.webp",
       live: "",
       code: "", // private repo
       caseStudy: {
