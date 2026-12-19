@@ -29,7 +29,7 @@ window.CONTENT = {
     ],
     stats: [
       { value: "4+", label: "Years of experience" },
-      { value: "3", label: "Featured projects" },
+      { value: "4", label: "Featured projects" },
     ],
     skills: ["Java", "Spring Boot", "Go", "Microservices", "REST APIs", "Angular", "React", "JavaScript", "TypeScript", "Material UI", "PostgreSQL", "MongoDB", "MariaDB", "Hibernate", "AWS Elastic Beanstalk", "Kubernetes", "Docker", "CI/CD", "Prometheus", "Grafana", "COBOL / DB2 / CICS", "Agile & Scrum"],
   },
@@ -50,6 +50,21 @@ window.CONTENT = {
   ],
 
   projects: [
+    {
+      title: "GCash Jr — Digital Wallet for Teens",
+      outcome: "GCash's e-wallet for minors aged 7 to 17: load, online payments, a Visa card and accounts linked to a parent, all built on a safe parent-led onboarding.",
+      role: "Mynt (GCash) · backend and native Android",
+      tags: ["Native Android", "Java", "Go", "Microservices", "Prometheus", "Grafana"],
+      image: "assets/gcash-jr.svg", // illustration; replace with an approved screenshot if allowed
+      live: "https://gcash.com/getting-started/gcash-jr",
+      liveLabel: "Product page",
+      code: "", // proprietary
+      caseStudy: {
+        problem: "Teens need a way to pay digitally, but onboarding a minor has to be safe, verified and led by a parent, without making the experience painful for either of them.",
+        solution: "I work on the backend and the native Android app. I engineer and maintain the parent-led registration flow, where a parent enters the child's details, sets a temporary MPIN, uploads documents and completes a face scan with the child, and I revamped the kid-led registration flow to make onboarding for underage users simpler. The work runs on a Java and Go microservices backend, with unit tests and monitoring in Prometheus and Grafana.",
+        result: "A secure, smoother onboarding for minors on one of the Philippines' largest e-wallets, with parents able to link up to five teen accounts.",
+      },
+    },
     {
       title: "AgriBridge — Farm-to-Market Platform",
       outcome: "A marketplace that connects farmers directly with wholesalers, with crop orders, payments, farmer training courses and an admin dashboard.",

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration of a parent-led registration flow for a teen e-wallet on Android">
+<rect width="800" height="500" fill="#e7ece3"/>
+<g font-family="system-ui,sans-serif">
+<text x="40" y="66" font-size="24" font-weight="700" fill="#1b2019">Teen e-wallet onboarding</text>
+<text x="40" y="94" font-size="15" fill="#545d51">Parent-led and kid-led registration on Android</text>
+<!-- phone 1 -->
+<rect x="60" y="130" width="190" height="340" rx="26" fill="#1b2019"/><rect x="70" y="146" width="170" height="308" rx="18" fill="#fff"/>
+<text x="86" y="182" font-size="13" font-weight="700" fill="#4a6343">STEP 1 · PARENT</text>
+<text x="86" y="206" font-size="15" font-weight="700" fill="#1b2019">Child's details</text>
+<rect x="86" y="222" width="138" height="30" rx="8" fill="#f4f6f1" stroke="#d3dccc"/><rect x="86" y="262" width="138" height="30" rx="8" fill="#f4f6f1" stroke="#d3dccc"/><rect x="86" y="302" width="138" height="30" rx="8" fill="#f4f6f1" stroke="#d3dccc"/>
+<rect x="86" y="398" width="138" height="36" rx="18" fill="#4a6343"/><text x="155" y="421" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Next</text>
+<!-- phone 2 -->
+<rect x="305" y="130" width="190" height="340" rx="26" fill="#1b2019"/><rect x="315" y="146" width="170" height="308" rx="18" fill="#fff"/>
+<text x="331" y="182" font-size="13" font-weight="700" fill="#4a6343">STEP 2 · VERIFY</text>
+<text x="331" y="206" font-size="15" font-weight="700" fill="#1b2019">ID &amp; face scan</text>
+<circle cx="400" cy="290" r="54" fill="none" stroke="#8a9a7b" stroke-width="4" stroke-dasharray="10 8"/><circle cx="400" cy="278" r="16" fill="#a3b396"/><path d="M372 318 q28 -30 56 0" fill="#a3b396"/>
+<rect x="331" y="398" width="138" height="36" rx="18" fill="#4a6343"/><text x="400" y="421" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Submit</text>
+<!-- phone 3 -->
+<rect x="550" y="130" width="190" height="340" rx="26" fill="#1b2019"/><rect x="560" y="146" width="170" height="308" rx="18" fill="#fff"/>
+<text x="576" y="182" font-size="13" font-weight="700" fill="#4a6343">STEP 3 · TEEN</text>
+<text x="576" y="206" font-size="15" font-weight="700" fill="#1b2019">Log in with MPIN</text>
+<g fill="#4a6343"><circle cx="600" cy="250" r="8"/><circle cx="628" cy="250" r="8"/><circle cx="656" cy="250" r="8"/><circle cx="684" cy="250" r="8" fill="#d3dccc"/></g>
+<rect x="576" y="290" width="138" height="70" rx="12" fill="#f4f6f1"/><text x="590" y="318" font-size="12" fill="#545d51">Wallet ready</text><text x="590" y="344" font-size="15" font-weight="700" fill="#1b2019">Load · Pay · Card</text>
+<path d="M258 300 h38" stroke="#5e7656" stroke-width="3" fill="none" marker-end="url(#a)"/><path d="M503 300 h38" stroke="#5e7656" stroke-width="3" fill="none" marker-end="url(#a)"/>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#5e7656"/></marker></defs>
+</svg>
