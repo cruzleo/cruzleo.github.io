@@ -12,8 +12,8 @@ window.CONTENT = {
       "I turn ideas into clean, working products — from first sketch to launch and beyond.", // PLACEHOLDER
     location: "Remote · available worldwide", // PLACEHOLDER
     available: true, // shows the "Available for new projects" badge
-    email: "hello@example.com", // PLACEHOLDER — your contact email
-    resume: "assets/resume.pdf", // PLACEHOLDER — drop your résumé at this path
+    email: "leocruz0899@gmail.com",
+    resume: "assets/Leo-Cruz-Resume.pdf",
     photo: "", // e.g. "assets/leo.webp" — empty shows your initials
     links: {
       linkedin: "https://www.linkedin.com/in/zleo-cruz/",

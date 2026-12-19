@@ -8,7 +8,7 @@ Open `content.js` and replace everything marked `PLACEHOLDER`.
   Put screenshots in `assets/` (WebP or PNG, about 1600×1000) and set `image`.
   Set `live` / `code` to show the "Live demo" / "Code" buttons.
 - **Photo:** add `assets/leo.webp` and set `photo: "assets/leo.webp"`.
-- **Résumé:** replace `assets/resume.pdf` with your own file.
+- **Résumé:** replace `assets/Leo-Cruz-Resume.pdf` (or point `resume` in content.js at a new file).
 - **Testimonials:** add real quotes to `testimonials`; the section appears automatically.
 - **Color:** sage green tokens live at the top of `styles.css` (`--sage-*`).
 
