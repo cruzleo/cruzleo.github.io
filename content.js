@@ -6,11 +6,11 @@
 window.CONTENT = {
   profile: {
     name: "Leo Cruz",
-    role: "Full-stack developer", // PLACEHOLDER
-    headline: "I build fast, reliable web apps that help businesses grow.", // PLACEHOLDER
+    role: "Fullstack Developer",
+    headline: "I build reliable, scalable web apps, from microservices to polished frontends.",
     intro:
-      "I turn ideas into clean, working products — from first sketch to launch and beyond.", // PLACEHOLDER
-    location: "Remote · available worldwide", // PLACEHOLDER
+      "Fullstack developer at Mynt (GCash). Backend-focused with Java, Spring Boot and Go, and at home on the frontend with React and Angular.",
+    location: "Mandaluyong City, Philippines",
     available: true, // shows the "Available for new projects" badge
     email: "leocruz0899@gmail.com",
     resume: "assets/Leo-Cruz-Resume.pdf",
@@ -23,14 +23,15 @@ window.CONTENT = {
 
   about: {
     bio: [
-      "I'm Leo, a developer who cares about building things that work well and feel simple to use.", // PLACEHOLDER
-      "I work closely with clients to understand the problem first, then ship in small, visible steps so there are no surprises.", // PLACEHOLDER
+      "I'm Leo, a fullstack developer with a backend focus. Since 2024 I've been at Mynt (GCash), where I help manage and scale a microservices architecture, built backend features for bills payment and load management, and own the parent-led and kid-led registration flows.",
+      "Before that, at Seven Seven Global Services (2022–2024), I led end-to-end development of a corporate learning management system with React and Spring Boot: automated course-approval workflows, admin tools and faster APIs.",
+      "I work in Agile teams and care about the unglamorous parts too: unit tests, monitoring with Prometheus and Grafana, and code reviews. I hold a BS in Computer Engineering from La Consolacion University of the Philippines.",
     ],
     stats: [
-      { value: "2022", label: "Building since" },
+      { value: "4+", label: "Years of experience" },
       { value: "3", label: "Featured projects" },
     ],
-    skills: ["JavaScript", "TypeScript", "React", "Angular", "Node.js", "Express", "Tailwind CSS", "Material UI", "PostgreSQL", "Redis", "Docker", "Kubernetes", "Google Cloud", "CI/CD", "Java", "Spring Boot", "NgRx", "jOOQ"],
+    skills: ["Java", "Spring Boot", "Go", "Microservices", "REST APIs", "Angular", "React", "JavaScript", "TypeScript", "Material UI", "PostgreSQL", "MongoDB", "MariaDB", "Hibernate", "AWS Elastic Beanstalk", "Kubernetes", "Docker", "CI/CD", "Prometheus", "Grafana", "COBOL / DB2 / CICS", "Agile & Scrum"],
   },
 
   services: [
