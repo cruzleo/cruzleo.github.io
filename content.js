@@ -55,6 +55,12 @@ window.CONTENT = {
       role: "Team project · design, frontend and backend",
       tags: ["Angular", "NgRx", "PrimeNG", "Spring Boot", "Spring Security + JWT", "PostgreSQL"],
       image: "assets/agribridge.webp",
+      detailImage: "assets/agribridge-ads.webp", // crop advertisements page, shown in the case study
+      // Full-page screenshots, opened when a visitor clicks the image
+      screens: [
+        { src: "assets/screens/agribridge-home.webp", caption: "Home page" },
+        { src: "assets/screens/agribridge-ads.webp", caption: "Crop advertisements" },
+      ],
       live: "",
       code: "https://github.com/patzluke/final_revalida_frontend",
       backend: "https://github.com/patzluke/final_revalida_backend",
@@ -71,6 +77,11 @@ window.CONTENT = {
       tags: ["Angular", "Angular Material", "FullCalendar", "Spring Boot", "jOOQ", "PostgreSQL", "JWT"],
       image: "assets/lms-home.webp",
       detailImage: "assets/lms-programs.webp", // programs page, shown in the case study
+      screens: [
+        { src: "assets/screens/lms-home.webp", caption: "Home page" },
+        { src: "assets/screens/lms-programs.webp", caption: "Programs" },
+        { src: "assets/screens/lms-admissions.webp", caption: "Admissions requirements and procedure" },
+      ],
       live: "",
       code: "", // private repo
       caseStudy: {
@@ -86,6 +97,13 @@ window.CONTENT = {
       tags: ["Angular", "Angular Material", "Spring Boot", "Spring Security + JWT", "PostgreSQL"],
       image: "assets/jewels-home.webp",
       detailImage: "assets/jewels.webp", // shop page, shown in the case study
+      detailScreen: 1, // which screenshot to open first from the case study (0 = first)
+      screens: [
+        { src: "assets/screens/jewels-home.webp", caption: "Home page" },
+        { src: "assets/screens/jewels-shop.webp", caption: "Shop" },
+        { src: "assets/screens/jewels-orders.webp", caption: "Order history" },
+        { src: "assets/screens/jewels-profile.webp", caption: "Profile" },
+      ],
       live: "",
       code: "", // private repo
       caseStudy: {

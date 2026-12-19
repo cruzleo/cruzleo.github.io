@@ -86,8 +86,16 @@
       width: "800", height: "500", loading: i === 0 ? "eager" : "lazy", decoding: "async",
     });
 
+    var media = img;
+    if (proj.screens && proj.screens.length) {
+      media = el("button", { type: "button", className: "zoom", "aria-label": "View screenshots of " + proj.title }, [
+        img, el("span", { className: "zoom__hint", "aria-hidden": "true", text: "Click to enlarge" }),
+      ]);
+      media.addEventListener("click", function () { openLightbox(proj, 0); });
+    }
+
     projectsWrap.appendChild(el("article", { className: "project-card reveal" }, [
-      el("div", { className: "project-card__media" }, [img]),
+      el("div", { className: "project-card__media" }, [media]),
       el("div", { className: "project-card__body" }, [
         el("h3", { className: "project-card__title", text: proj.title }),
         proj.role ? el("p", { className: "project-card__role", text: proj.role }) : null,
@@ -123,8 +131,63 @@
     var cta = el("a", { href: "#contact", className: "btn btn--ghost", text: "Start a similar project" });
     cta.addEventListener("click", function () { dialog.close(); });
     links.appendChild(cta);
+    currentProject = proj;
+    var zoom = document.getElementById("cs-zoom");
+    var hasScreens = !!(proj.screens && proj.screens.length);
+    zoom.disabled = !hasScreens;
+    zoom.style.cursor = hasScreens ? "" : "default";
+    zoom.querySelector(".zoom__hint").hidden = !hasScreens;
     dialog.showModal();
   }
+  var currentProject = null;
+  document.getElementById("cs-zoom").addEventListener("click", function () {
+    if (!currentProject || !currentProject.screens) return;
+    var detail = currentProject.detailImage || currentProject.image;
+    // Start on the screenshot that matches the picture shown, if there is one.
+    var start = currentProject.detailScreen || 0;
+    if (currentProject.detailScreen == null) {
+      currentProject.screens.forEach(function (sc, i) { if (sc.src.split("/").pop() === detail.split("/").pop()) start = i; });
+    }
+    openLightbox(currentProject, start);
+  });
+
+  // ---------- Screenshot lightbox ----------
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lb-img");
+  var lbStage = document.getElementById("lb-stage");
+  var lbPrev = document.getElementById("lb-prev");
+  var lbNext = document.getElementById("lb-next");
+  var lbState = { proj: null, i: 0, trigger: null };
+  function showScreen(i) {
+    var list = lbState.proj.screens;
+    lbState.i = Math.max(0, Math.min(i, list.length - 1));
+    var sc = list[lbState.i];
+    lbImg.removeAttribute("width");
+    lbImg.removeAttribute("height");
+    lbImg.src = sc.src;
+    lbImg.alt = lbState.proj.title + " — " + sc.caption;
+    document.getElementById("lb-caption").textContent = lbState.proj.title.split(" — ")[0] + " · " + sc.caption;
+    document.getElementById("lb-count").textContent = list.length > 1 ? (lbState.i + 1) + " / " + list.length : "";
+    lbPrev.disabled = lbState.i === 0;
+    lbNext.disabled = lbState.i === list.length - 1;
+    lbPrev.hidden = lbNext.hidden = list.length < 2;
+    lbStage.scrollTop = 0;
+  }
+  function openLightbox(proj, i) {
+    lbState.proj = proj;
+    lbState.trigger = document.activeElement;
+    showScreen(i || 0);
+    lb.showModal();
+  }
+  lbPrev.addEventListener("click", function () { showScreen(lbState.i - 1); });
+  lbNext.addEventListener("click", function () { showScreen(lbState.i + 1); });
+  document.getElementById("lb-close").addEventListener("click", function () { lb.close(); });
+  lb.addEventListener("click", function (e) { if (e.target === lb) lb.close(); });
+  lb.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") { e.preventDefault(); showScreen(lbState.i + 1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); showScreen(lbState.i - 1); }
+  });
+  lb.addEventListener("close", function () { if (lbState.trigger) lbState.trigger.focus(); });
   document.getElementById("cs-close").addEventListener("click", function () { dialog.close(); });
   dialog.addEventListener("click", function (e) { if (e.target === dialog) dialog.close(); });
   dialog.addEventListener("close", function () { if (lastTrigger) lastTrigger.focus(); });

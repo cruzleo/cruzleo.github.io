@@ -244,3 +244,42 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ---------- Gentle reveal on scroll ---------- */
 .reveal { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.is-visible { opacity: 1; transform: none; }
+
+/* ---------- Click-to-enlarge screenshots ---------- */
+.zoom {
+  position: relative; display: block; width: 100%; padding: 0; border: 0; background: none;
+  cursor: zoom-in; color: inherit; font: inherit;
+}
+.zoom img { transition: transform .4s ease; }
+.zoom:hover img { transform: scale(1.03); }
+.project-card__media { overflow: hidden; }
+.project-card__media .zoom { height: 100%; }
+.zoom__hint {
+  position: absolute; right: var(--space-3); bottom: var(--space-3);
+  display: inline-flex; align-items: center; gap: var(--space-1);
+  padding: 0.3rem 0.7rem; border-radius: 999px; font-size: 0.8125rem; font-weight: 600;
+  background: rgb(18 21 17 / 0.72); color: #fff; opacity: 0; transform: translateY(4px);
+  transition: opacity .2s, transform .2s;
+}
+.zoom:hover .zoom__hint, .zoom:focus-visible .zoom__hint { opacity: 1; transform: none; }
+@media (hover: none) { .zoom__hint { opacity: 1; transform: none; } }
+.modal .zoom { margin-bottom: var(--space-6); border-radius: var(--radius-sm); overflow: hidden; }
+.modal .zoom .modal__img { margin-bottom: 0; }
+
+.lightbox {
+  width: min(100% - 1rem, 1200px); height: calc(100dvh - 1rem); max-height: none; padding: 0;
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text);
+  overflow: hidden;
+}
+.lightbox[open] { display: flex; flex-direction: column; }
+.lightbox::backdrop { background: rgb(18 21 17 / 0.8); backdrop-filter: blur(3px); }
+.lightbox__bar {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+  padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--border);
+}
+.lightbox__caption { margin: 0; font-weight: 600; }
+.lightbox__count { color: var(--muted); font-weight: 500; font-size: 0.875rem; margin-left: var(--space-2); }
+.lightbox__nav { display: flex; gap: var(--space-2); }
+.lightbox__nav button[disabled] { opacity: .35; cursor: default; }
+.lightbox__stage { flex: 1; overflow-y: auto; background: var(--tint); -webkit-overflow-scrolling: touch; }
+.lightbox__stage img { width: 100%; height: auto; }

@@ -121,7 +121,10 @@
       <button class="icon-btn modal__close" type="button" id="cs-close" aria-label="Close case study">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
-      <img class="modal__img" id="cs-img" src="data:," alt="" width="800" height="500">
+      <button class="zoom" type="button" id="cs-zoom" aria-label="View full screenshots">
+        <img class="modal__img" id="cs-img" src="data:," alt="" width="800" height="500">
+        <span class="zoom__hint" aria-hidden="true">Click to enlarge</span>
+      </button>
       <h2 id="cs-title">Case study</h2>
       <p class="modal__role" id="cs-role" hidden></p>
       <ul class="tags" id="cs-tags"></ul>
@@ -129,6 +132,26 @@
       <h3>What I built</h3><p id="cs-solution"></p>
       <h3>The result</h3><p id="cs-result"></p>
       <div class="modal__links" id="cs-links"></div>
+    </div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-caption">
+    <div class="lightbox__bar">
+      <p class="lightbox__caption"><span id="lb-caption">Screenshot</span> <span class="lightbox__count" id="lb-count"></span></p>
+      <div class="lightbox__nav">
+        <button class="icon-btn" type="button" id="lb-prev" aria-label="Previous screenshot">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <button class="icon-btn" type="button" id="lb-next" aria-label="Next screenshot">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+        <button class="icon-btn" type="button" id="lb-close" aria-label="Close screenshots">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="lightbox__stage" id="lb-stage">
+      <img id="lb-img" src="data:," alt="" width="1400" height="900">
     </div>
   </dialog>
 
