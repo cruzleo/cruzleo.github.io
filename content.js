@@ -69,7 +69,8 @@ window.CONTENT = {
       outcome: "A school system with a public site and portals for admins, faculty, students and parents: admissions, enrollment, grades, attendance, schedules and evaluations.",
       role: "Team of 4 · design, frontend and backend (179 commits)",
       tags: ["Angular", "Angular Material", "FullCalendar", "Spring Boot", "jOOQ", "PostgreSQL", "JWT"],
-      image: "assets/lms.svg", // replace with a real screenshot (faculty dashboard)
+      image: "assets/lms-home.webp",
+      detailImage: "assets/lms-programs.webp", // programs page, shown in the case study
       live: "",
       code: "", // private repo
       caseStudy: {
