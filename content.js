@@ -28,7 +28,7 @@ window.CONTENT = {
     ],
     stats: [
       { value: "2022", label: "Building since" },
-      { value: "7", label: "Featured projects" },
+      { value: "3", label: "Featured projects" },
     ],
     skills: ["JavaScript", "TypeScript", "React", "Angular", "Node.js", "Express", "Tailwind CSS", "Material UI", "PostgreSQL", "Redis", "Docker", "Kubernetes", "Google Cloud", "CI/CD", "Java", "Spring Boot", "NgRx", "jOOQ"],
   },
@@ -92,58 +92,6 @@ window.CONTENT = {
         problem: "A jewelry business needed an online store customers could trust, and a simple way for staff to manage products and orders.",
         solution: "Customers browse by category, view products, add to cart, check out, track orders and edit their profile; admins get a secured dashboard for products, customers and orders. Built with Angular 16 and Angular Material on a Spring Boot 3.1 API (Spring Security, JWT, JPA, Mail) and PostgreSQL. On the frontend I built the main and shared modules, navbar, landing, shop, category and product pages, cart, checkout, orders, profile update, the admin dashboard and the add/update product pages. On the backend I built the Category, Product and Cart APIs with image upload, the full Orders feature, product status, and reworked the User model and service.",
         result: "A working store with a full purchase flow and admin tools, shipped by a three-person team in June 2023, with most of the shopping experience built by me.",
-      },
-    },
-    {
-      title: "Domescape — Boutique Glamping",
-      outcome: "An image-led website for a glamping retreat in Nasugbu, Philippines, with a film, gallery and booking request form.",
-      tags: ["HTML", "Tailwind CSS", "JavaScript"],
-      image: "assets/domescape.webp",
-      live: "", // add the live URL if the site is hosted
-      code: "https://github.com/cruzleo/domescape",
-      caseStudy: {
-        problem: "A new glamping brand needed a website that sells the feeling of the place: quiet, nature-first and premium.",
-        solution: "A single-page site built around large photography and a brand film, with calm typography (Playfair Display + Lato), a booking bar for arrival, departure and guests, and sections for the philosophy, the domes and the pool.",
-        result: "A fast, responsive brand site that looks at home on phones and large screens alike.", // add a real result if you have one (launch date, bookings)
-      },
-    },
-    {
-      title: "Movies & Series Web App",
-      outcome: "A streaming-style app to browse trending titles, search and filter by genre, and save a personal watch list.",
-      tags: ["React", "Material UI", "TMDB API", "EmailJS"],
-      image: "assets/movie-app.svg", // replace with a real screenshot
-      live: "",
-      code: "", // private repo — make it public to show a Code button
-      caseStudy: {
-        problem: "Finding something to watch means jumping between sites. The goal was one clean place to discover movies and shows.",
-        solution: "A React app on the TMDB API with trending, genre filters, multi-search and detail pages, plus sign up, login, OTP email verification and password reset via EmailJS, and a saved 'My List'. Built with Material UI and bundled with esbuild.",
-        result: "A complete multi-page app with accounts, search and personal lists, responsive down to mobile with its own mobile nav and search.",
-      },
-    },
-    {
-      title: "Multi-Container App on Kubernetes",
-      outcome: "A React + Express app with a Redis worker and Postgres, containerised with Docker and deployed to Google Kubernetes Engine by CI.",
-      tags: ["Kubernetes", "Docker", "GKE", "Travis CI", "Redis", "PostgreSQL"],
-      image: "assets/k8s-app.svg",
-      live: "",
-      code: "", // private repo
-      caseStudy: {
-        problem: "Practise running a real multi-service system in production: separate frontend, API, background worker, cache and database.",
-        solution: "Split the app into client, server and worker services with their own Dockerfiles, wrote Kubernetes deployments, services, an ingress and a persistent volume for Postgres, and a Travis CI pipeline that builds, tags and pushes images, then rolls them out to a GKE cluster.",
-        result: "Every push builds and deploys automatically, with versioned images so each release can be traced and rolled back.",
-      },
-    },
-    {
-      title: "Angular PWA — Blog & Books",
-      outcome: "An installable Angular app with blog, book and user modules that keeps working offline.",
-      tags: ["Angular", "TypeScript", "Angular Material", "PWA"],
-      image: "assets/angular-pwa.svg", // replace with a real screenshot
-      live: "", // add the Netlify URL if it is still live
-      code: "https://github.com/cruzleo/cruzleo-exercise8-pwadeploy",
-      caseStudy: {
-        problem: "Build a content app that loads fast and stays usable on poor connections.",
-        solution: "An Angular 15 app split into lazy-loaded feature modules (blog, book, user) with Angular Material, CRUD forms, and an Angular service worker for offline caching, deployed to Netlify.",
-        result: "An installable progressive web app with a clean modular structure that is easy to extend.",
       },
     },
   ],
