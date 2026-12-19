@@ -50,6 +50,21 @@ window.CONTENT = {
 
   projects: [
     {
+      title: "AgriBridge — Farm-to-Market Platform",
+      outcome: "A marketplace that connects farmers directly with wholesalers, with crop orders, payments, farmer training courses and an admin dashboard.",
+      role: "Team project · design, frontend and backend",
+      tags: ["Angular", "NgRx", "PrimeNG", "Spring Boot", "Spring Security + JWT", "PostgreSQL"],
+      image: "assets/agribridge.webp",
+      live: "",
+      code: "https://github.com/patzluke/final_revalida_frontend",
+      backend: "https://github.com/patzluke/final_revalida_backend",
+      caseStudy: {
+        problem: "Farmers depend on middlemen to sell their crops, and wholesalers struggle to find reliable supply. Both sides needed one trusted place to trade.",
+        solution: "A full-stack platform with three roles. Wholesalers post crop advertisements, farmers respond and sell, and orders and payments are tracked end to end. Farmers can enrol in courses and read farming tips, both sides can file complaints, and admins manage everything from a dashboard with Chart.js reports. The Angular 16 frontend uses NgRx for state, PrimeNG and Bootstrap for UI and GSAP/AOS for motion; the Spring Boot 3 REST API uses Spring Security with JWT, JPA on PostgreSQL, email OTP verification, notifications and file uploads.",
+        result: "A working real-time marketplace with role-based dashboards for farmers, wholesalers and admins, built as a team. I worked across the design, the frontend and the backend.",
+      },
+    },
+    {
       title: "Domescape — Boutique Glamping",
       outcome: "An image-led website for a glamping retreat in Nasugbu, Philippines, with a film, gallery and booking request form.",
       tags: ["HTML", "Tailwind CSS", "JavaScript"],

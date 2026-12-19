@@ -159,6 +159,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .project-card__body { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); flex: 1; }
 .project-card__title { margin: 0; font-size: 1.25rem; }
 .project-card__outcome { color: var(--muted); margin: 0; }
+.project-card__role { margin: 0; font-size: 0.875rem; font-weight: 600; color: var(--accent-strong); }
+.modal .modal__role { margin: calc(var(--space-2) * -1) 0 var(--space-4); font-weight: 600; color: var(--accent-strong); }
 .project-card__actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: auto; padding-top: var(--space-3); }
 .project-card__actions .btn { padding: 0.5rem 1rem; font-size: 0.9375rem; }
 
