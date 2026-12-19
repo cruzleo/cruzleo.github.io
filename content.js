@@ -29,7 +29,7 @@ window.CONTENT = {
     ],
     stats: [
       { value: "4+", label: "Years of experience" },
-      { value: "4", label: "Featured projects" },
+      { value: "5", label: "Featured projects" },
     ],
     skills: ["Java", "Spring Boot", "Go", "Microservices", "REST APIs", "Angular", "React", "JavaScript", "TypeScript", "Material UI", "PostgreSQL", "MongoDB", "MariaDB", "Hibernate", "AWS Elastic Beanstalk", "Kubernetes", "Docker", "CI/CD", "Prometheus", "Grafana", "COBOL / DB2 / CICS", "Agile & Scrum"],
   },
@@ -63,6 +63,25 @@ window.CONTENT = {
         problem: "Teens need a way to pay digitally, but onboarding a minor has to be safe, verified and led by a parent, without making the experience painful for either of them.",
         solution: "I work on the backend and the native Android app. I engineer and maintain the parent-led registration flow, where a parent enters the child's details, sets a temporary MPIN, uploads documents and completes a face scan with the child, and I revamped the kid-led registration flow to make onboarding for underage users simpler. The work runs on a Java and Go microservices backend, with unit tests and monitoring in Prometheus and Grafana.",
         result: "A secure, smoother onboarding for minors on one of the Philippines' largest e-wallets, with parents able to link up to five teen accounts.",
+      },
+    },
+    {
+      title: "Seven Seven Institute of Technology — Corporate LMS",
+      outcome: "The company learning platform for employees: course catalog, enrollment, quizzes and exams, certificates, leaderboards, forums and manager approvals.",
+      role: "Seven Seven Global Services · application developer, frontend and backend",
+      tags: ["React", "Spring Boot", "Spring Security + JWT", "PostgreSQL", "JasperReports", "Java"],
+      image: "assets/77lms-catalog.webp",
+      detailImage: "assets/77lms-home.webp",
+      screens: [
+        { src: "assets/screens/77lms-catalog.webp", caption: "Course catalog" },
+        { src: "assets/screens/77lms-home.webp", caption: "Home page" },
+      ],
+      live: "",
+      code: "", // private company repo
+      caseStudy: {
+        problem: "Employees needed one place to find training, enroll and prove completion, and managers needed a clear way to approve course requests.",
+        solution: "A React frontend on a Spring Boot REST API (Spring Security with JWT, JPA, PostgreSQL, Mail and JasperReports) covering courses and modules, quizzes and exams, certificates and badges, leaderboards, forums, trainer schedules and training bonds. I led end-to-end development of key features: I revamped the course list page and other UI components, built automated approval workflows for course requests, created admin tools such as logic that assigns a default training approver to learners without a manager, and worked with QA to fix critical bugs and speed up slow API calls.",
+        result: "A faster, more responsive learning portal with a streamlined course-request lifecycle, used across the company for internal training.",
       },
     },
     {
