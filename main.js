@@ -104,7 +104,7 @@
   function openCaseStudy(proj) {
     lastTrigger = document.activeElement;
     var img = document.getElementById("cs-img");
-    img.src = proj.image;
+    img.src = proj.detailImage || proj.image;
     img.alt = "Screenshot of " + proj.title;
     document.getElementById("cs-title").textContent = proj.title;
     var role = document.getElementById("cs-role");
