@@ -1,6 +1,6 @@
 # Design system: Leo Cruz portfolio
 
-Status: draft for Leo's review, 2026-12-29. Nothing here is applied to the live site yet.
+Status: approved by Leo, 2026-12-29. Being applied in the steps listed at the end.
 
 ## Direction: the fact sheet
 
