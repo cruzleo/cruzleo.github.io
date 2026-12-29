@@ -13,7 +13,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=202612291400">
+  <link rel="stylesheet" href="styles.css?v=202612291405">
   <script>
     // Apply saved/system theme before paint to avoid a flash.
     (function () {
@@ -70,46 +70,43 @@
       </div>
     </section>
 
-    <section class="section section--tint" id="services" aria-labelledby="services-title">
+    <section class="section section--rule" id="services" aria-labelledby="services-title">
       <div class="container">
-        <div class="section__head">
-          <p class="eyebrow">Services</p>
-          <h2 id="services-title">How I can help</h2>
+        <h2 class="section__title" id="services-title">How I can help</h2>
+        <div class="columns" id="services-list"></div>
+      </div>
+    </section>
+
+    <section class="section section--rule" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <div class="about__body">
+          <h2 id="about-title">A bit about me</h2>
+          <div id="bio"></div>
+          <a class="btn btn--secondary" id="resume-link" href="assets/Leo-Cruz-Resume.pdf" download>Download résumé</a>
         </div>
-        <div class="services" id="services-list"></div>
+        <div class="about__side">
+          <img class="about__photo" id="photo" src="data:," alt="" width="800" height="1000" hidden>
+          <h3>Tools I use</h3>
+          <dl class="facts" id="skills"></dl>
+        </div>
       </div>
     </section>
 
-    <section class="section container about" id="about" aria-labelledby="about-title">
-      <div class="about__media">
-        <div class="avatar" id="avatar" aria-hidden="true"></div>
-        <dl class="stats" id="stats"></dl>
-      </div>
-      <div class="about__body">
-        <p class="eyebrow">About</p>
-        <h2 id="about-title">A bit about me</h2>
-        <div id="bio"></div>
-        <h3 class="about__sub">Tools I use</h3>
-        <ul class="tags" id="skills"></ul>
-        <a class="btn btn--secondary" id="resume-link" href="assets/Leo-Cruz-Resume.pdf" download>Download résumé</a>
+    <section class="section section--rule" id="testimonials" aria-labelledby="testimonials-title" hidden>
+      <div class="container">
+        <h2 class="section__title" id="testimonials-title">What clients say</h2>
+        <div class="columns" id="testimonials-list"></div>
       </div>
     </section>
 
-    <section class="section container" id="testimonials" aria-labelledby="testimonials-title" hidden>
-      <div class="section__head">
-        <p class="eyebrow">Kind words</p>
-        <h2 id="testimonials-title">What clients say</h2>
-      </div>
-      <div class="testimonials" id="testimonials-list"></div>
-    </section>
-
-    <section class="section container" id="contact" aria-labelledby="contact-title">
-      <div class="contact">
-        <p class="eyebrow">Contact</p>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
         <h2 id="contact-title">Have a project in mind?</h2>
         <p class="contact__text">Tell me what you're building. I usually reply within one business day.</p>
-        <a class="btn btn--primary" id="email-link" href="mailto:leocruz0899@gmail.com">Email me</a>
-        <ul class="social" id="social"></ul>
+        <div class="contact__links">
+          <a class="btn btn--field" id="email-link" href="mailto:leocruz0899@gmail.com">Email me</a>
+          <ul class="links" id="social"></ul>
+        </div>
       </div>
     </section>
   </main>
@@ -117,7 +114,7 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <p>© <span id="year">2026</span> <span data-bind="profile.name">Leo Cruz</span></p>
-      <ul class="social social--small" id="social-footer"></ul>
+      <ul class="links" id="social-footer"></ul>
     </div>
   </footer>
 
@@ -162,7 +159,7 @@
     </section>
   </dialog>
 
-  <script src="content.js?v=202612291400"></script>
-  <script src="main.js?v=202612291400"></script>
+  <script src="content.js?v=202612291405"></script>
+  <script src="main.js?v=202612291405"></script>
 </body>
 </html>

@@ -20,7 +20,7 @@ window.CONTENT = {
     available: true, // adds the "Status: Available for new projects" row
     email: "leocruz0899@gmail.com",
     resume: "assets/Leo-Cruz-Resume.pdf",
-    photo: "", // e.g. "assets/leo.webp" — empty shows your initials
+    photo: "", // e.g. "assets/leo.webp", 4:5, at least 800 by 1000px; empty shows no photo
     links: {
       linkedin: "https://www.linkedin.com/in/zleo-cruz/",
       github: "https://github.com/cruzleo",
@@ -33,11 +33,13 @@ window.CONTENT = {
       "Before that, at Seven Seven Global Services (2022–2024), I led end-to-end development of a corporate learning management system with React and Spring Boot: automated course-approval workflows, admin tools and faster APIs.",
       "I work in Agile teams and care about the unglamorous parts too: unit tests, monitoring with Prometheus and Grafana, and code reviews. I hold a BS in Computer Engineering from La Consolacion University of the Philippines.",
     ],
-    stats: [
-      { value: "4+", label: "Years of experience" },
-      { value: "5", label: "Featured projects" },
+    skills: [
+      { label: "Backend", value: "Java, Spring Boot, Go, Microservices, REST APIs, Hibernate, COBOL / DB2 / CICS" },
+      { label: "Frontend", value: "Angular, React, JavaScript, TypeScript, Material UI" },
+      { label: "Data", value: "PostgreSQL, MongoDB, MariaDB" },
+      { label: "Operations", value: "AWS Elastic Beanstalk, Kubernetes, Docker, CI/CD, Prometheus, Grafana" },
+      { label: "Ways of working", value: "Agile & Scrum" },
     ],
-    skills: ["Java", "Spring Boot", "Go", "Microservices", "REST APIs", "Angular", "React", "JavaScript", "TypeScript", "Material UI", "PostgreSQL", "MongoDB", "MariaDB", "Hibernate", "AWS Elastic Beanstalk", "Kubernetes", "Docker", "CI/CD", "Prometheus", "Grafana", "COBOL / DB2 / CICS", "Agile & Scrum"],
   },
 
   services: [
