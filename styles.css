@@ -181,19 +181,22 @@ ul { margin: 0; padding: 0; list-style: none; }
   .nav__links li + li { border-top: 1px solid var(--border); }
 }
 
+/* ---------- Fact list (label, value, hairline) ---------- */
+.facts { margin: 0; border-bottom: 1px solid var(--border); font-size: var(--text-sm); line-height: 1.5; font-variant-numeric: tabular-nums; }
+.facts div { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: var(--space-4); padding-block: var(--space-3); border-top: 1px solid var(--border); }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; font-weight: 500; }
+.dot { display: inline-block; width: 8px; height: 8px; margin-right: var(--space-2); border-radius: 50%; background: var(--accent); }
+
+/* Text beside facts: 7 and 5 columns, stacked on small screens */
+.split { display: grid; gap: var(--space-8) var(--space-16); }
+@media (min-width: 860px) { .split { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
+
 /* ---------- Hero ---------- */
-.hero { padding-block: clamp(4rem, 12vw, 8rem) clamp(3rem, 8vw, 6rem); max-width: 860px; margin-inline: auto; text-align: center; }
-.badge {
-  display: inline-flex; align-items: center; gap: var(--space-2);
-  padding: 0.35rem 0.85rem; border-radius: var(--radius-sm); font-size: 0.875rem; font-weight: 500;
-  background: var(--tint); border: 1px solid var(--border); color: var(--muted); margin-bottom: var(--space-6);
-}
-.badge__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent); }
+.hero { padding-block: clamp(3rem, 8vw, 6rem); align-items: end; }
 .hero__title { margin-bottom: var(--space-6); }
-.hero__name { display: block; color: var(--accent-strong); font-size: 0.55em; letter-spacing: -0.02em; margin-bottom: var(--space-3); }
-.hero__intro { font-size: clamp(1.0625rem, 2vw, 1.25rem); color: var(--muted); max-width: 600px; margin-inline: auto; margin-bottom: var(--space-8); }
-.hero__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-3); margin-bottom: var(--space-6); }
-.hero__meta { color: var(--muted); font-size: 0.9375rem; margin: 0; }
+.hero__intro { max-width: 34em; margin-bottom: var(--space-8); font-size: var(--text-lg); line-height: 1.5; color: var(--muted); }
+.hero__ctas { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-4); }
 
 /* ---------- Sections ---------- */
 .section { padding-block: clamp(3.5rem, 8vw, 6rem); }
