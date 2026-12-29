@@ -232,6 +232,23 @@
     });
   }
 
+  // ---------- Phone menu ----------
+  var navToggle = document.getElementById("nav-toggle");
+  var navLinks = document.getElementById("nav-links");
+  function setMenu(open) {
+    navLinks.classList.toggle("is-open", open);
+    navToggle.setAttribute("aria-expanded", String(open));
+  }
+  function menuIsOpen() { return navLinks.classList.contains("is-open"); }
+  navToggle.addEventListener("click", function () { setMenu(!menuIsOpen()); });
+  navLinks.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("click", function (e) {
+    if (menuIsOpen() && !e.target.closest(".site-header")) setMenu(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && menuIsOpen()) { setMenu(false); navToggle.focus(); }
+  });
+
   // ---------- Theme toggle ----------
   var root = document.documentElement;
   var toggle = document.getElementById("theme-toggle");
