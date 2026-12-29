@@ -13,7 +13,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=202612291355">
+  <link rel="stylesheet" href="styles.css?v=202612291400">
   <script>
     // Apply saved/system theme before paint to avoid a flash.
     (function () {
@@ -63,12 +63,11 @@
       </dl>
     </section>
 
-    <section class="section container" id="work" aria-labelledby="work-title">
-      <div class="section__head">
-        <p class="eyebrow">Selected work</p>
-        <h2 id="work-title">Projects I'm proud of</h2>
+    <section class="section section--rule" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <h2 class="section__title" id="work-title">Projects I'm proud of</h2>
+        <div id="projects"></div>
       </div>
-      <div class="projects" id="projects"></div>
     </section>
 
     <section class="section section--tint" id="services" aria-labelledby="services-title">
@@ -129,17 +128,17 @@
       </button>
     </div>
     <div class="modal__inner">
-      <button class="zoom" type="button" id="cs-zoom" aria-label="View full screenshots">
-        <img class="modal__img" id="cs-img" src="data:," alt="" width="800" height="500">
-        <span class="zoom__hint" aria-hidden="true">Click to enlarge</span>
+      <h2 class="modal__title" id="cs-title">Case study</h2>
+      <p class="modal__kind" id="cs-kind"></p>
+      <button class="zoom" type="button" id="cs-zoom" aria-label="View screenshots">
+        <img class="shot" id="cs-img" src="data:," alt="" width="800" height="500">
+        <span class="zoom__hint" aria-hidden="true">View screenshots</span>
       </button>
-      <h2 id="cs-title">Case study</h2>
-      <p class="modal__role" id="cs-role" hidden></p>
-      <ul class="tags" id="cs-tags"></ul>
+      <dl class="facts" id="cs-facts"></dl>
       <h3>The problem</h3><p id="cs-problem"></p>
       <h3>What I built</h3><p id="cs-solution"></p>
       <h3>The result</h3><p id="cs-result"></p>
-      <div class="modal__links" id="cs-links"></div>
+      <div class="actions" id="cs-links"></div>
     </div>
   </dialog>
 
@@ -158,12 +157,12 @@
         </button>
       </div>
     </div>
-    <div class="lightbox__stage" id="lb-stage">
+    <section class="lightbox__stage" id="lb-stage" aria-label="Screenshot, scrollable" tabindex="0">
       <img id="lb-img" src="data:," alt="" width="1400" height="900">
-    </div>
+    </section>
   </dialog>
 
-  <script src="content.js?v=202612291355"></script>
-  <script src="main.js?v=202612291355"></script>
+  <script src="content.js?v=202612291400"></script>
+  <script src="main.js?v=202612291400"></script>
 </body>
 </html>

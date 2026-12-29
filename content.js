@@ -1,6 +1,7 @@
 /*
  * content.js — the only file you need to edit.
  * Anything marked "PLACEHOLDER" is sample text: replace it with your own.
+ * The first project is shown large; the others follow as rows.
  * To add a project, copy one block in `projects`. To remove one, delete its block.
  */
 window.CONTENT = {
@@ -56,11 +57,16 @@ window.CONTENT = {
 
   projects: [
     {
-      title: "GCash Jr — Digital Wallet for Teens",
+      title: "GCash Jr",
+      kind: "Digital wallet for teens",
       outcome: "GCash's e-wallet for minors aged 7 to 17: load, online payments, a Visa card and accounts linked to a parent, all built on a safe parent-led onboarding.",
-      role: "Mynt (GCash) · backend and native Android",
+      facts: [
+        { label: "Company", value: "Mynt (GCash)" },
+        { label: "My part", value: "Backend and native Android" },
+      ], // "Built with" is added from `tags`
       tags: ["Native Android", "Java", "Go", "Microservices", "Prometheus", "Grafana"],
-      image: "assets/gcash-jr.svg", // illustration; replace with an approved screenshot if allowed
+      image: "assets/gcash-jr.svg", // replace with an approved screenshot if allowed
+      drawing: true, // an illustration, not a screenshot: shown whole instead of cropped
       live: "https://gcash.com/getting-started/gcash-jr",
       liveLabel: "Product page",
       code: "", // proprietary
@@ -71,9 +77,13 @@ window.CONTENT = {
       },
     },
     {
-      title: "Seven Seven Institute of Technology — Corporate LMS",
+      title: "Seven Seven Institute of Technology",
+      kind: "Corporate LMS",
       outcome: "The company learning platform for employees: course catalog, enrollment, quizzes and exams, certificates, leaderboards, forums and manager approvals.",
-      role: "Seven Seven Global Services · application developer, frontend and backend",
+      facts: [
+        { label: "Company", value: "Seven Seven Global Services" },
+        { label: "My part", value: "Application developer, frontend and backend" },
+      ], // "Built with" is added from `tags`
       tags: ["React", "Spring Boot", "Spring Security + JWT", "PostgreSQL", "JasperReports", "Java"],
       image: "assets/77lms-catalog.webp",
       detailImage: "assets/77lms-home.webp",
@@ -90,9 +100,13 @@ window.CONTENT = {
       },
     },
     {
-      title: "AgriBridge — Farm-to-Market Platform",
+      title: "AgriBridge",
+      kind: "Farm-to-market platform",
       outcome: "A marketplace that connects farmers directly with wholesalers, with crop orders, payments, farmer training courses and an admin dashboard.",
-      role: "Team project · design, frontend and backend",
+      facts: [
+        { label: "Team", value: "Group project" },
+        { label: "My part", value: "Design, frontend and backend" },
+      ], // "Built with" is added from `tags`
       tags: ["Angular", "NgRx", "PrimeNG", "Spring Boot", "Spring Security + JWT", "PostgreSQL"],
       image: "assets/agribridge.webp",
       detailImage: "assets/agribridge-ads.webp", // crop advertisements page, shown in the case study
@@ -111,9 +125,13 @@ window.CONTENT = {
       },
     },
     {
-      title: "CALM University — School Management System",
+      title: "CALM University",
+      kind: "School management system",
       outcome: "A school system with a public site and portals for admins, faculty, students and parents: admissions, enrollment, grades, attendance, schedules and evaluations.",
-      role: "Team of 4 · design, frontend and backend (179 commits)",
+      facts: [
+        { label: "Team", value: "Team of 4" },
+        { label: "My part", value: "Design, frontend and backend (179 commits)" },
+      ], // "Built with" is added from `tags`
       tags: ["Angular", "Angular Material", "FullCalendar", "Spring Boot", "jOOQ", "PostgreSQL", "JWT"],
       image: "assets/lms-home.webp",
       detailImage: "assets/lms-programs.webp", // programs page, shown in the case study
@@ -131,9 +149,13 @@ window.CONTENT = {
       },
     },
     {
-      title: "Jewels in the Palace — Online Jewelry Store",
+      title: "Jewels in the Palace",
+      kind: "Online jewelry store",
       outcome: "A full-stack jewelry shop with categories, product pages, cart, checkout and order tracking, plus an admin dashboard with top-5 best sellers.",
-      role: "Team of 3 · frontend and backend (80 commits)",
+      facts: [
+        { label: "Team", value: "Team of 3" },
+        { label: "My part", value: "Frontend and backend (80 commits)" },
+      ], // "Built with" is added from `tags`
       tags: ["Angular", "Angular Material", "Spring Boot", "Spring Security + JWT", "PostgreSQL"],
       image: "assets/jewels-home.webp",
       detailImage: "assets/jewels.webp", // shop page, shown in the case study
