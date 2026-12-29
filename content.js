@@ -6,12 +6,17 @@
 window.CONTENT = {
   profile: {
     name: "Leo Cruz",
-    role: "Fullstack Developer",
     headline: "I build reliable, scalable web apps, from microservices to polished frontends.",
     intro:
       "Fullstack developer at Mynt (GCash). Backend-focused with Java, Spring Boot and Go, and at home on the frontend with React and Angular.",
-    location: "Mandaluyong City, Philippines",
-    available: true, // shows the "Available for new projects" badge
+    // Rows beside the headline. Keep them short, and only facts you can back up.
+    facts: [
+      { label: "Now", value: "Mynt (GCash), since 2024" },
+      { label: "Before", value: "Seven Seven Global Services, 2022–2024" },
+      { label: "Works in", value: "Java, Spring Boot, Go, React, Angular" },
+      { label: "Based in", value: "Mandaluyong City, Philippines" },
+    ],
+    available: true, // adds the "Status: Available for new projects" row
     email: "leocruz0899@gmail.com",
     resume: "assets/Leo-Cruz-Resume.pdf",
     photo: "", // e.g. "assets/leo.webp" — empty shows your initials

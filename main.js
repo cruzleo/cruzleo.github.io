@@ -45,7 +45,14 @@
   });
 
   var p = C.profile;
-  document.getElementById("availability").hidden = !p.available;
+  function factRow(label, value, dot) {
+    var dd = el("dd", {}, [dot ? el("span", { className: "dot", "aria-hidden": "true" }) : null]);
+    dd.appendChild(document.createTextNode(value));
+    return el("div", {}, [el("dt", { text: label }), dd]);
+  }
+  var heroFacts = document.getElementById("hero-facts");
+  heroFacts.replaceChildren.apply(heroFacts, p.facts.map(function (f) { return factRow(f.label, f.value); }));
+  if (p.available) heroFacts.appendChild(factRow("Status", "Available for new projects", true));
   document.getElementById("year").textContent = new Date().getFullYear();
 
   // ---------- Contact + social ----------
