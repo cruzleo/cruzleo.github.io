@@ -151,24 +151,34 @@ ul { margin: 0; padding: 0; list-style: none; }
 .icon-btn:hover { background: var(--tint); }
 
 /* ---------- Header ---------- */
-.site-header {
-  position: sticky; top: 0; z-index: 50;
-  background: color-mix(in srgb, var(--bg) 85%, transparent);
-  backdrop-filter: saturate(160%) blur(10px);
-  border-bottom: 1px solid var(--border);
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 1px solid var(--border); }
+.nav { display: flex; align-items: center; gap: var(--space-3); height: 4rem; }
+.nav__brand {
+  display: inline-flex; align-items: center; min-height: var(--control); margin-right: auto;
+  font: 600 var(--text-lg) / 1 var(--font-display); color: var(--text); text-decoration: none; white-space: nowrap;
 }
-.nav { display: flex; align-items: center; gap: var(--space-6); height: 4rem; }
-.nav__brand { font: 600 var(--text-lg) / 1 var(--font-display); color: var(--text); text-decoration: none; }
-.nav__links { display: flex; gap: var(--space-6); margin-left: auto; }
-.nav__links a { color: var(--muted); text-decoration: none; font-weight: 500; font-size: 0.9375rem; }
-.nav__links a:hover { color: var(--text); }
-.nav__actions { display: flex; align-items: center; gap: var(--space-3); }
+.nav__links { display: flex; }
+.nav__links a {
+  display: flex; align-items: center; min-height: var(--control); padding-inline: var(--space-3);
+  color: var(--text); font-size: var(--text-ui); font-weight: 500; line-height: 1.25; text-decoration: none;
+}
+.nav__links a:hover { color: var(--text); text-decoration: underline; }
+.nav__toggle { display: none; }
 .icon--sun { display: none; }
 [data-theme="dark"] .icon--sun { display: block; }
 [data-theme="dark"] .icon--moon { display: none; }
-@media (max-width: 640px) {
-  .nav__links { display: none; }
-  .nav__actions { margin-left: auto; }
+@media (max-width: 719px) {
+  .nav { gap: var(--space-1); }
+  .nav .btn { padding-inline: var(--space-3); white-space: nowrap; }
+  .nav__toggle { display: inline-flex; background: none; color: var(--text); }
+  .nav__toggle:hover { background: var(--tint); }
+  .nav__links {
+    display: none; position: absolute; inset: 100% 0 auto; padding: var(--space-2) var(--gutter) var(--space-4);
+    background: var(--surface); border-block: 1px solid var(--border); box-shadow: var(--shadow);
+  }
+  .nav__links.is-open { display: block; }
+  .nav__links a { min-height: 3rem; padding-inline: 0; }
+  .nav__links li + li { border-top: 1px solid var(--border); }
 }
 
 /* ---------- Hero ---------- */
@@ -334,6 +344,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* ---------- Very small phones ---------- */
 @media (max-width: 374px) {
+  .nav .btn { padding-inline: var(--space-2); }
   .contact { padding-inline: var(--space-4); }
   .contact .btn { max-width: 100%; padding-inline: var(--space-4); }
   .contact .btn .icon { display: none; } /* no room beside the email address */
