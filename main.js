@@ -77,9 +77,9 @@
       more.addEventListener("click", function () { openCaseStudy(proj); });
       actions.appendChild(more);
     }
-    if (proj.live) actions.appendChild(iconLink(proj.live, proj.liveLabel || "Live demo", "external", { className: "btn btn--ghost", target: "_blank", rel: "noopener" }));
-    if (proj.code) actions.appendChild(iconLink(proj.code, proj.backend ? "Frontend" : "Code", "code", { className: "btn btn--ghost", target: "_blank", rel: "noopener" }));
-    if (proj.backend) actions.appendChild(iconLink(proj.backend, "Backend", "code", { className: "btn btn--ghost", target: "_blank", rel: "noopener" }));
+    if (proj.live) actions.appendChild(iconLink(proj.live, proj.liveLabel || "Live demo", "external", { className: "btn btn--secondary", target: "_blank", rel: "noopener" }));
+    if (proj.code) actions.appendChild(iconLink(proj.code, proj.backend ? "Frontend" : "Code", "code", { className: "btn btn--secondary", target: "_blank", rel: "noopener" }));
+    if (proj.backend) actions.appendChild(iconLink(proj.backend, "Backend", "code", { className: "btn btn--secondary", target: "_blank", rel: "noopener" }));
 
     var img = el("img", {
       src: proj.image, alt: "Screenshot of " + proj.title,
@@ -126,9 +126,9 @@
     var links = document.getElementById("cs-links");
     links.replaceChildren();
     if (proj.live) links.appendChild(iconLink(proj.live, proj.liveLabel || "Live demo", "external", { className: "btn btn--primary", target: "_blank", rel: "noopener" }));
-    if (proj.code) links.appendChild(iconLink(proj.code, proj.backend ? "Frontend code" : "View code", "code", { className: "btn btn--ghost", target: "_blank", rel: "noopener" }));
-    if (proj.backend) links.appendChild(iconLink(proj.backend, "Backend code", "code", { className: "btn btn--ghost", target: "_blank", rel: "noopener" }));
-    var cta = el("a", { href: "#contact", className: "btn btn--ghost", text: "Start a similar project" });
+    if (proj.code) links.appendChild(iconLink(proj.code, proj.backend ? "Frontend code" : "View code", "code", { className: "btn btn--secondary", target: "_blank", rel: "noopener" }));
+    if (proj.backend) links.appendChild(iconLink(proj.backend, "Backend code", "code", { className: "btn btn--secondary", target: "_blank", rel: "noopener" }));
+    var cta = el("a", { href: "#contact", className: "btn btn--secondary", text: "Start a similar project" });
     cta.addEventListener("click", function () { dialog.close(); });
     links.appendChild(cta);
     currentProject = proj;
