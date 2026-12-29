@@ -45,15 +45,15 @@ window.CONTENT = {
   services: [
     {
       title: "Web apps",
-      text: "Dashboards, portals and tools built to be fast, secure and easy to maintain.",
+      text: "Portals and dashboards, like the corporate learning platform I led at Seven Seven.",
     },
     {
-      title: "Websites & landing pages",
-      text: "Clean, responsive sites that load quickly and turn visitors into customers.",
+      title: "Online stores",
+      text: "Catalog, cart, checkout and order tracking, like Jewels in the Palace.",
     },
     {
-      title: "APIs & integrations",
-      text: "Connect your systems, automate the busywork and keep your data in sync.",
+      title: "APIs and backend services",
+      text: "Java and Go services with tests and monitoring, the kind of work I do at GCash.",
     },
   ],
 
