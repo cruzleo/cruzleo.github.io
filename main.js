@@ -19,16 +19,9 @@
     return path.split(".").reduce(function (o, k) { return o && o[k]; }, C);
   }
   var ICONS = {
-    linkedin: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10v6.5M7.5 7.3v.2M11.5 16.5V10m0 3c0-1.7 1.2-3 2.7-3s2.3 1 2.3 2.8v3.7"/></svg>',
-    github: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.8 2.3 5.8 2.6 5.8 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.4 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>',
     email: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6.5 9-6.5"/></svg>',
     external: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
   };
-  var SERVICE_ICONS = [
-    '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>',
-    '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 9h16M9 13h6"/></svg>',
-    '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>',
-  ];
   function iconLink(href, label, icon, extra) {
     var a = el("a", Object.assign({ href: href }, extra || {}));
     a.innerHTML = ICONS[icon] || "";
@@ -60,16 +53,18 @@
   email.innerHTML = ICONS.email;
   email.appendChild(document.createTextNode(p.email));
 
-  function socialItems() {
+  function linkItems(withResume) {
     var items = [];
-    if (p.links.linkedin) items.push(iconLink(p.links.linkedin, "LinkedIn", "linkedin", { target: "_blank", rel: "noopener" }));
-    if (p.links.github) items.push(iconLink(p.links.github, "GitHub", "github", { target: "_blank", rel: "noopener" }));
-    return items;
+    var ext = { target: "_blank", rel: "noopener" };
+    if (p.links.linkedin) items.push(el("a", Object.assign({ href: p.links.linkedin, text: "LinkedIn" }, ext)));
+    if (p.links.github) items.push(el("a", Object.assign({ href: p.links.github, text: "GitHub" }, ext)));
+    if (withResume && p.resume) items.push(el("a", { href: p.resume, download: "", text: "Résumé" }));
+    return items.map(function (a) { return el("li", {}, [a]); });
   }
-  ["social", "social-footer"].forEach(function (id) {
-    var list = document.getElementById(id);
-    socialItems().forEach(function (a) { list.appendChild(el("li", {}, [a])); });
-  });
+  var social = document.getElementById("social");
+  social.replaceChildren.apply(social, linkItems(false));
+  var footer = document.getElementById("social-footer");
+  footer.replaceChildren.apply(footer, linkItems(true));
 
   // ---------- Projects ----------
   function projectFacts(proj) {
@@ -207,29 +202,17 @@
 
   // ---------- Services ----------
   var servicesWrap = document.getElementById("services-list");
-  C.services.forEach(function (s, i) {
-    var icon = el("div", { className: "service__icon" });
-    icon.innerHTML = SERVICE_ICONS[i % SERVICE_ICONS.length];
-    servicesWrap.appendChild(el("article", { className: "service" }, [
-      icon, el("h3", { text: s.title }), el("p", { text: s.text }),
-    ]));
+  C.services.forEach(function (s) {
+    servicesWrap.appendChild(el("article", { className: "column" }, [el("h3", { text: s.title }), el("p", { text: s.text })]));
   });
 
   // ---------- About ----------
-  var avatar = document.getElementById("avatar");
-  if (p.photo) {
-    avatar.appendChild(el("img", { src: p.photo, alt: "", width: "320", height: "320", loading: "lazy" }));
-  } else {
-    avatar.textContent = p.name.split(" ").map(function (w) { return w[0]; }).join("").slice(0, 2);
-  }
+  var photo = document.getElementById("photo");
+  if (p.photo) { photo.src = p.photo; photo.alt = "Portrait of " + p.name; photo.hidden = false; }
   var bio = document.getElementById("bio");
   C.about.bio.forEach(function (t) { bio.appendChild(el("p", { text: t })); });
-  var stats = document.getElementById("stats");
-  C.about.stats.forEach(function (s) {
-    stats.appendChild(el("div", {}, [el("dt", { text: s.label }), el("dd", { text: s.value })]));
-  });
   var skills = document.getElementById("skills");
-  C.about.skills.forEach(function (s) { skills.appendChild(el("li", { text: s })); });
+  C.about.skills.forEach(function (s) { skills.appendChild(factRow(s.label, s.value)); });
   var resume = document.getElementById("resume-link");
   if (p.resume) resume.href = p.resume; else resume.hidden = true;
 
@@ -239,7 +222,7 @@
     var tWrap = document.getElementById("testimonials-list");
     C.testimonials.forEach(function (t) {
       var cap = el("figcaption", {}, [el("strong", { text: t.name }), document.createTextNode(t.role || "")]);
-      tWrap.appendChild(el("figure", { className: "testimonial" }, [
+      tWrap.appendChild(el("figure", { className: "column testimonial" }, [
         el("blockquote", { text: "“" + t.quote + "”" }), cap,
       ]));
     });
